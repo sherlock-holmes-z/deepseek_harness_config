@@ -51,4 +51,11 @@
 
 ## MCP
 
-- `context7` — 检索库的最新文档和代码示例（工具 `resolve-library-id`、`query-docs`）
+两条连接均已连通、工具已注入当前会话（核验 2026-12-08 22:52）：
+
+- `context7`（server `context7-context7`）— 检索库的最新文档与代码示例。streamable-http，`https://mcp.context7.com/mcp`，无鉴权；项目级，仅 `deepseek_harness_config` 可用；始终注入。工具：`resolve-library-id`、`query-docs`
+- `notion`（server `notion-notion`）— Notion 页面与数据库的检索、读写。streamable-http，`https://mcp.notion.com/mcp`，OAuth 授权；全局范围；始终注入。共 73 个工具，常用 `notion-search`、`notion-fetch`、`notion-create-pages`、`notion-update-page`
+
+健康检查：两个连接器均 1/1 Server 可用（ok）。实际调用已验证：Context7 检索有返回、配额未耗尽；Notion 检索与页面读取可用。
+
+凭据不进本仓库：Context7 无鉴权，Notion 走 OAuth，换机后需重新授权。
