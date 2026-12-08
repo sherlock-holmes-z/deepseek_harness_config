@@ -2,18 +2,20 @@
 
 ## 插件
 
-- `dshmarket` — 插件市场，浏览/搜索/一键安装社区插件
-- `dsh-mobile-plugin` — 手机端 API 与 relay 客户端
-- `dsh-opencode-session` — 给 OpenCode Go 请求自动加会话头，修复 400
-- `dsh-context` — 上下文看板与 `/context` 命令
+按 `dsh.profile.bundles` 的加载顺序，前两项随 DSH 自带：
+
+- `@deepseek-ai/dsh-base` — 基础层（随 DSH 自带）
+- `@deepseek-ai/dsh-web-app` — Web 应用层（随 DSH 自带）
 - `dsh-payroll-audit` — 工资表核对（社保/公积金/个税）
+- `dshmarket` — 插件市场，浏览/搜索/一键安装社区插件
+- `dsh-context` — 上下文看板与 `/context` 命令
+- `dsh-opencode-session` — 给 OpenCode Go 请求自动加会话头，修复 400
+- `@deepseek-ai/dsh-experimental-auto-review` — Auto 权限逐工具 LLM 复核
 - `dsh-manage-session` — 会话管理台（归档/删除/回收站/体检）
 - `dsh-notify-me` — 离开页面时的通知提醒
 - `dsh-mcp-connector` — MCP 连接器管理
-- `dsh-obsidian` — 连接本地 Obsidian 库，读写笔记
-- `@deepseek-ai/dsh-experimental-auto-review` — Auto 权限逐工具 LLM 复核
-
-（`@deepseek-ai/dsh-base`、`@deepseek-ai/dsh-web-app` 随 DSH 自带）
+- `dsh-better-sidebar` — 侧栏工作台：文件树与编辑器、Git 变更与提交图、任务/子代理视图、侧聊
+- `dsh-mobile-plugin` — 手机端 API 与 relay 客户端
 
 ## Skills
 
